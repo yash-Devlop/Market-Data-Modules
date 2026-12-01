@@ -1,0 +1,28 @@
+[project]
+name = "live-market-data"
+version = "0.1.0"
+description = "Dummy market-data provider and live market-data service"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "websockets",
+    "pyyaml",
+]
+
+[project.scripts]
+dummy-data-provider = "dummy_data_provider.__main__:main"
+live-market-data = "live_market_data.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["dummy_data_provider", "live_market_data"]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]

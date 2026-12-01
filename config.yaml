@@ -1,0 +1,25 @@
+# Live Market Provider configuration
+# The upstream feed it subscribes to. In development this is the
+# dummy data provider; in production point it at the real exchange gateway.
+upstream:
+  url: "ws://127.0.0.1:8000/ws"
+  instruments:
+    - NIFTY
+    - SENSEX
+    - BANKEX
+    - BANKNIFTY
+    - NIFTY01DEC2626000CE
+  reconnect_seconds: 3
+  max_retries: 3
+
+server:
+  host: "127.0.0.1"
+  port: 8100
+
+logging:
+  file: "logs/upstream.log"
+  level: "INFO"
+
+storage:
+  root: "cache"
+  history: 10
