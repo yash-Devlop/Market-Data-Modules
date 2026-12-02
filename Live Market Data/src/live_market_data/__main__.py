@@ -1,7 +1,7 @@
 import uvicorn
 
-from .app import app
-from .config import load_config
+from .api.app import app
+from .core.config import load_config
 
 
 def main() -> None:

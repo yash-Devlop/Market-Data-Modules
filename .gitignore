@@ -6,15 +6,8 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
 .venv
-
-# Logs
 logs/
-
-# Tick cache
 cache/
 
 uv.lock
-tests/
-test/
