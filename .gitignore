@@ -11,3 +11,5 @@ logs/
 cache/
 
 uv.lock
+.pytest_cache/
+data/

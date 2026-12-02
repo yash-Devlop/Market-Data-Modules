@@ -1,0 +1,12 @@
+server:
+  host: 127.0.0.1
+  port: 8200
+
+limits:
+  actions: 10
+  window_seconds: 1.0
+  workers: 10
+
+storage:
+  database: data/executor.db
+  dispatch_log: data/exchange_dispatches.csv

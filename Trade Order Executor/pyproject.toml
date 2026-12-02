@@ -1,0 +1,27 @@
+[project]
+name = "trade-order-executor"
+version = "0.1.0"
+description = "Rate-limited trade order executor with a simulated exchange"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pyyaml",
+]
+
+[project.scripts]
+trade-order-executor = "trade_order_executor.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]
+
+[dependency-groups]
+dev = [
+    "httpx",
+    "pytest",
+]
